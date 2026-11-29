@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-11-28)
+## Today's Thoughts (2026-11-29)
 
-1. Progress is not linear; every setback carries lessons that propel us forward.
-2. The only way to do great work is to care deeply about what you do.
+1. True learning requires us to unlearn what we thought we knew.
+2. Complexity is often the enemy of execution; simplicity creates momentum.
 
 ---
 
-*Last updated: 2026-11-28 17:21:57*
+*Last updated: 2026-11-29 17:25:52*
 
 *This README is automatically regenerated daily with fresh thoughts.*
