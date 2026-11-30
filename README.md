@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-11-29)
+## Today's Thoughts (2026-11-30)
 
-1. True learning requires us to unlearn what we thought we knew.
-2. Complexity is often the enemy of execution; simplicity creates momentum.
+1. Collaboration multiplies possibilities that individual effort alone cannot reach.
+2. Learning to say no protects the space needed to say yes to what truly matters.
 
 ---
 
-*Last updated: 2026-11-29 17:25:52*
+*Last updated: 2026-11-30 21:58:22*
 
 *This README is automatically regenerated daily with fresh thoughts.*
