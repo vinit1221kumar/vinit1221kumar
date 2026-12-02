@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-11-30)
+## Today's Thoughts (2026-12-02)
 
-1. Collaboration multiplies possibilities that individual effort alone cannot reach.
-2. Learning to say no protects the space needed to say yes to what truly matters.
+1. The future belongs to those who build instead of merely observe.
+2. Creativity flourishes when we give ourselves permission to explore without judgment.
 
 ---
 
-*Last updated: 2026-11-30 21:58:22*
+*Last updated: 2026-12-02 06:32:48*
 
 *This README is automatically regenerated daily with fresh thoughts.*
