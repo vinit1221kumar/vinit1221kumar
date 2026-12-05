@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-12-04)
+## Today's Thoughts (2026-12-05)
 
-1. The questions we ask shape the answers we discover and the paths we take.
-2. True confidence comes from accepting both our strengths and our limitations.
+1. The obstacles we face are the raw material for our greatest achievements.
+2. Patience and persistence are the foundation upon which lasting achievements are built.
 
 ---
 
-*Last updated: 2026-12-04 17:42:53*
+*Last updated: 2026-12-05 17:45:03*
 
 *This README is automatically regenerated daily with fresh thoughts.*
