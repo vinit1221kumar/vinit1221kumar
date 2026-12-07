@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-12-06)
+## Today's Thoughts (2026-12-07)
 
-1. The only way to do great work is to care deeply about what you do.
-2. Failure is not the opposite of success—it's a prerequisite for it.
+1. Every problem contains the seed of an equal or greater opportunity.
+2. True confidence comes from accepting both our strengths and our limitations.
 
 ---
 
-*Last updated: 2026-12-06 17:39:26*
+*Last updated: 2026-12-07 22:29:52*
 
 *This README is automatically regenerated daily with fresh thoughts.*
