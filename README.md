@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-12-13)
+## Today's Thoughts (2026-12-14)
 
-1. The discipline to start is important, but the discipline to finish is transformative.
-2. Reflection is not a luxury; it's the compass that keeps us moving in the right direction.
+1. Meaningful impact comes from consistent effort applied over time, not from sudden bursts.
+2. The obstacles we face are the raw material for our greatest achievements.
 
 ---
 
-*Last updated: 2026-12-13 00:53:41*
+*Last updated: 2026-12-14 00:32:05*
 
 *This README is automatically regenerated daily with fresh thoughts.*
