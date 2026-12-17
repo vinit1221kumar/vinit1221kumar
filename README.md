@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-12-16)
+## Today's Thoughts (2026-12-17)
 
-1. The greatest discoveries often come from the intersection of curiosity and persistence.
-2. Our greatest limitations often exist only in the boundaries of our imagination.
+1. Success is not a destination; it's the accumulation of meaningful decisions made daily.
+2. Adversity reveals our character and refines our capabilities in ways comfort never could.
 
 ---
 
-*Last updated: 2026-12-16 19:16:53*
+*Last updated: 2026-12-17 15:37:19*
 
 *This README is automatically regenerated daily with fresh thoughts.*
