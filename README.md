@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-12-27)
+## Today's Thoughts (2026-12-28)
 
-1. The willingness to be vulnerable is the gateway to authentic growth.
-2. Systems and habits free our minds to focus on what truly matters.
+1. The smallest actions, repeated consistently, create the greatest transformations.
+2. Learning to say no protects the space needed to say yes to what truly matters.
 
 ---
 
-*Last updated: 2026-12-27 15:51:49*
+*Last updated: 2026-12-28 19:46:06*
 
 *This README is automatically regenerated daily with fresh thoughts.*
