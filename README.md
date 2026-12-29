@@ -6,13 +6,13 @@ Every day at a scheduled time, this repository generates exactly 2 unique, refle
 
 ---
 
-## Today's Thoughts (2026-12-28)
+## Today's Thoughts (2026-12-29)
 
-1. The smallest actions, repeated consistently, create the greatest transformations.
-2. Learning to say no protects the space needed to say yes to what truly matters.
+1. The best time to plant a tree was yesterday; the second best time is now.
+2. The future belongs to those who build instead of merely observe.
 
 ---
 
-*Last updated: 2026-12-28 19:46:06*
+*Last updated: 2026-12-29 16:57:10*
 
 *This README is automatically regenerated daily with fresh thoughts.*
